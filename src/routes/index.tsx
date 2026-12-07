@@ -53,7 +53,7 @@ function Index() {
       <DuaSection />
     </main>}
     {phase === "intro" && <CinematicIntro onComplete={complete} videoSrc={introVideo.url} fallbackSrc={REPO_VIDEO} onVisible={markFilmReady} hold={curtain} />}
-    {/* The opening card stays above the waiting film until its gold thread has become the film's. */}
+    {/* The exact first-frame still stays above the film until its first frame is ready. */}
     {(phase === "closed" || (phase === "intro" && curtain)) && <OpeningScreen onOpen={open} leaving={phase === "intro"} film={film} onGone={liftCurtain} />}
     </>
   );

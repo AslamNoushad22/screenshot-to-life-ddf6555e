@@ -4,3 +4,8 @@
 - [x] Transfer original media to this project.
 - [x] Import invitation, event helpers, and original styling.
 - [x] Run original tests and verify desktop/phone guest flows.
+
+## Opening refinement
+- [x] Inspect first video frame and original thread asset.
+- [x] Replace only opening composition and make direct first-frame handover.
+- [x] Verify mobile/desktop continuity and preserved behavior.

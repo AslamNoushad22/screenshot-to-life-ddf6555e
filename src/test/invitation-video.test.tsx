@@ -73,7 +73,7 @@ describe("Cinematic intro video integration", () => {
     }
   });
 
-  it("holds the film on its first frame under the opening card, and starts it only once the card has handed over", async () => {
+  it("hands the exact first-frame opening directly to the ready film without a timed transition", async () => {
     vi.useFakeTimers();
     try {
       const pause = vi.spyOn(HTMLMediaElement.prototype, "pause").mockImplementation(() => undefined);
@@ -91,14 +91,7 @@ describe("Cinematic intro video integration", () => {
       fireEvent.playing(playingVideo);
       expect(pause).toHaveBeenCalledTimes(1);
 
-      await act(async () => { await vi.advanceTimersByTimeAsync(2000); });
-      // The thread is still on its way: the card stays, the film waits. Never a gap.
-      expect(container.querySelector(".opening.is-leaving")).not.toBeNull();
-      expect(play).toHaveBeenCalledTimes(1);
-
-      // The handover finishes, then the card is taken away.
-      await act(async () => { await vi.advanceTimersByTimeAsync(1000); });
-      await act(async () => { await vi.advanceTimersByTimeAsync(1000); });
+      // No clock advance: readiness alone removes the still and releases playback.
       expect(container.querySelector(".opening")).toBeNull();
       expect(container.querySelector("video")).not.toBeNull();
       expect(play).toHaveBeenCalledTimes(2);

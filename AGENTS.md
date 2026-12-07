@@ -33,3 +33,4 @@ use the editor.
 - Preserve the TanStack home route and existing package pins when importing source; this repository already uses the supported framework.
 - Keep event facts and calendar/countdown/share logic in browser-safe helpers, with the cinematic invitation in focused components; this preserves the source experience without backend dependencies.
 - Import binary media through project-owned asset pointers; this keeps the invitation independent of the original project’s asset store.
+- Keep the opening still framed exactly like the intro video and release it on film readiness without invoking the preserved match-cut module; this provides a direct first-frame handover without changing film tracking or overlays.
