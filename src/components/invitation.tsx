@@ -3,10 +3,11 @@ import { ArrowDown, ArrowUpRight, CalendarDays, Clock3, Download, MapPin, Messag
 import { Button } from "@/components/ui/button";
 import { announcement, bismillah, coupleNames, createCalendar, dua, event, getCountdown, whatsappUrl } from "@/lib/event";
 import { ARCH_VIDEO, announcementReveal, archMatrix3d, videoBox } from "@/lib/arch-tracking";
-import { ThreadMatchCut, type FilmSource } from "@/components/thread-match-cut";
+import type { FilmSource } from "@/components/thread-match-cut";
+import firstFrame from "@/assets/invitation-first-frame.png.asset.json";
 import { MEDIA } from "@/lib/media";
 
-const { damask, card, thread, arch } = MEDIA;
+const { thread, arch } = MEDIA;
 
 function FineDivider() {
   return <div className="fine-divider" aria-hidden="true"><span /></div>;
@@ -105,42 +106,29 @@ function ArchAnnouncement({ highlightRef, inkRef }: { highlightRef: RefObject<HT
   </>;
 }
 
-const CURTAIN_FADE_MS = 900;
-
-// While `leaving`, the opening screen stays on top of the intro, which waits on its first frame:
-// a gilt rule on the card becomes the film's gold thread and the film spreads out from it.
+// The still and the held film share exactly the same framing. Hand over only when
+// the film reports frame one ready; the existing match-cut implementation is untouched.
 export function OpeningScreen({ onOpen, leaving = false, film = null, onGone }: { onOpen: () => void; leaving?: boolean; film?: FilmSource | null; onGone?: () => void }) {
-  const [fading, setFading] = useState(false);
-  const gone = useCallback(() => onGone?.(), [onGone]);
-  const fade = useCallback(() => setFading(true), []);
-
   useEffect(() => {
-    if (!fading) return;
-    const goneTimer = window.setTimeout(gone, CURTAIN_FADE_MS);
-    return () => window.clearTimeout(goneTimer);
-  }, [fading, gone]);
+    if (leaving && film) onGone?.();
+  }, [leaving, film, onGone]);
 
   return (
-    <main className={`opening${leaving ? " is-leaving" : ""}${fading ? " is-fading" : ""}`} inert={leaving} aria-hidden={leaving ? true : undefined}>
-      <img className="opening-background" src={damask} width={1536} height={1024} alt="" fetchPriority="high" />
-      <div className="opening-card">
-        <img className="opening-card-paper" src={card} width={1024} height={1536} alt="" fetchPriority="high" />
+    <main className={`opening${leaving ? " is-leaving" : ""}`} inert={leaving} aria-hidden={leaving ? true : undefined}>
+      <div className="opening-scene">
+        <img className="opening-background" src={firstFrame.url} width={720} height={1280} alt="" fetchPriority="high" />
         <div className="opening-content">
-          <div className="opening-heading">
-            <p className="opening-eyebrow">A SPECIAL INVITATION</p>
-            <p className="opening-message">You are warmly invited to celebrate<br />a beautiful beginning</p>
-          </div>
-          <FineDivider />
+          <p className="opening-eyebrow">THE NIKAH</p>
           <h1 className="opening-names">
             <span>{event.bride}</span>
             <span className="ampersand">&amp;</span>
             <span>{event.groom}</span>
           </h1>
+          <p className="opening-message">Together with their families, invite you to celebrate their Nikah.</p>
           <p className="opening-date">{event.dateLabel}</p>
           <Button variant="invitation" onClick={onOpen}>OPEN INVITATION <MoveRight aria-hidden="true" /></Button>
         </div>
       </div>
-      {leaving && <ThreadMatchCut film={film} onDone={gone} onFallback={fade} />}
     </main>
   );
 }
