@@ -195,7 +195,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--antique); outli
   .opening-date { font-size: 17px; }
   .opening .invitation-button { min-height: 52px; font-size: 12px; max-width: 280px; }
 }
-@media (min-width: 1100px) and (min-height: 1000px) { .opening-names { font-size: 88px; } .opening-message { font-size: 23px; } }
+@media (min-width: 1100px) and (min-height: 1100px) { .opening-names { font-size: 88px; } .opening-message { font-size: 23px; } }
 @media (prefers-reduced-motion: reduce) { .opening.is-leaving .opening-content { animation-duration: 1ms; } }
 .blessing-line { font-family: var(--font-display); font-style: italic; line-height: 1.5; }
 .fine-divider { display: flex; align-items: center; justify-content: center; gap: 17px; color: var(--antique); margin: 28px auto; }
