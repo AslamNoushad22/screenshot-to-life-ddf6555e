@@ -3,8 +3,9 @@
     "capability": "code",
     "source": "src/routes/index.tsx and invitation components",
     "outcome": "migrate",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "schema",
@@ -17,8 +18,9 @@
     "capability": "records",
     "source": "Event constants bundled in src/lib/event.ts",
     "outcome": "migrate",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "auth identities",
@@ -38,22 +40,25 @@
     "capability": "uploaded file bytes",
     "source": "Four pictures, paper texture, intro film",
     "outcome": "migrate",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "external providers",
     "source": "Google Maps and WhatsApp links",
     "outcome": "preserve",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "public endpoints",
     "source": "Home page only",
     "outcome": "migrate",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "callbacks",
@@ -73,8 +78,9 @@
     "capability": "schedules",
     "source": "Browser countdown only",
     "outcome": "migrate",
-    "status": "imported",
-    "next_action": "Verify original guest experience"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   },
   {
     "capability": "secrets",
@@ -94,7 +100,8 @@
     "capability": "verification",
     "source": "Source tests and desktop/phone guest flow",
     "outcome": "verify",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
   }
 ]
