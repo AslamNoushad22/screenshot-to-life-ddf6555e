@@ -9,3 +9,7 @@
 - [x] Inspect first video frame and original thread asset.
 - [x] Replace only opening composition and make direct first-frame handover.
 - [x] Verify mobile/desktop continuity and preserved behavior.
+
+## Unified opening and transition
+- [x] Rework bronze foreground lettering and refined gold control.
+- [ ] Verify foreground exit and exact-frame continuity on desktop and mobile.
