@@ -73,7 +73,7 @@ describe("Cinematic intro video integration", () => {
     }
   });
 
-  it("hands the exact first-frame opening directly to the ready film without a timed transition", async () => {
+  it("holds frame one until the foreground exits, then releases the ready film", async () => {
     vi.useFakeTimers();
     try {
       const pause = vi.spyOn(HTMLMediaElement.prototype, "pause").mockImplementation(() => undefined);
@@ -91,7 +91,9 @@ describe("Cinematic intro video integration", () => {
       fireEvent.playing(playingVideo);
       expect(pause).toHaveBeenCalledTimes(1);
 
-      // No clock advance: readiness alone removes the still and releases playback.
+      // Readiness cannot remove the still before the foreground has finished fading.
+      expect(container.querySelector(".opening")).not.toBeNull();
+      await act(async () => { await vi.advanceTimersByTimeAsync(600); });
       expect(container.querySelector(".opening")).toBeNull();
       expect(container.querySelector("video")).not.toBeNull();
       expect(play).toHaveBeenCalledTimes(2);

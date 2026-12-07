@@ -109,9 +109,15 @@ function ArchAnnouncement({ highlightRef, inkRef }: { highlightRef: RefObject<HT
 // The still and the held film share exactly the same framing. Hand over only when
 // the film reports frame one ready; the existing match-cut implementation is untouched.
 export function OpeningScreen({ onOpen, leaving = false, film = null, onGone }: { onOpen: () => void; leaving?: boolean; film?: FilmSource | null; onGone?: () => void }) {
+  const [foregroundGone, setForegroundGone] = useState(false);
   useEffect(() => {
-    if (leaving && film) onGone?.();
-  }, [leaving, film, onGone]);
+    if (!leaving) return;
+    const timer = window.setTimeout(() => setForegroundGone(true), 600);
+    return () => window.clearTimeout(timer);
+  }, [leaving]);
+  useEffect(() => {
+    if (leaving && film && foregroundGone) onGone?.();
+  }, [leaving, film, foregroundGone, onGone]);
 
   return (
     <main className={`opening${leaving ? " is-leaving" : ""}`} inert={leaving} aria-hidden={leaving ? true : undefined}>
