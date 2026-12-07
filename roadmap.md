@@ -13,3 +13,8 @@
 ## Unified opening and transition
 - [x] Rework bronze foreground lettering and refined gold control.
 - [x] Verify foreground exit and exact-frame continuity on desktop and mobile.
+
+## Opening typography and name hierarchy
+- [x] Add the "WITH THE BLESSINGS OF ALLAH" label above the names.
+- [x] Give the names a naturally heavier calligraphic script in espresso brown.
+- [ ] Verify mobile/desktop composition, date line, and preserved film transition.
