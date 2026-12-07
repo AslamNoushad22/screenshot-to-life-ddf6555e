@@ -17,4 +17,4 @@
 ## Opening typography and name hierarchy
 - [x] Add the "WITH THE BLESSINGS OF ALLAH" label above the names.
 - [x] Give the names a naturally heavier calligraphic script in espresso brown.
-- [ ] Verify mobile/desktop composition, date line, and preserved film transition.
+- [x] Verify mobile/desktop composition, date line, and preserved film transition.
