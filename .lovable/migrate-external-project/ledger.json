@@ -1,0 +1,107 @@
+[
+  {
+    "capability": "code",
+    "source": "src/routes/index.tsx and invitation components",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "schema",
+    "source": "No datastore or schema call sites",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Event constants bundled in src/lib/event.ts",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "auth identities",
+    "source": "No login or user accounts",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "authorization",
+    "source": "Public invitation only",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Four pictures, paper texture, intro film",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Maps and WhatsApp links",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "public endpoints",
+    "source": "Home page only",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "callbacks",
+    "source": "None detected",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "None detected",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "Browser countdown only",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  },
+  {
+    "capability": "secrets",
+    "source": "No environment variables or provider keys",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "No published source URL or provider callback changes",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "verification",
+    "source": "Source tests and desktop/phone guest flow",
+    "outcome": "verify",
+    "status": "verified",
+    "next_action": "",
+    "evidence": "20 original tests passed; desktop and phone opening, film playback/pause/transition/skip, section scrolling, calendar download, directions and share URLs verified; no browser errors or horizontal overflow."
+  }
+]
