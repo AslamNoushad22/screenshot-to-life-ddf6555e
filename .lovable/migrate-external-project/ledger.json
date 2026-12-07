@@ -3,8 +3,8 @@
     "capability": "code",
     "source": "src/routes/index.tsx and invitation components",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "schema",
@@ -17,8 +17,8 @@
     "capability": "records",
     "source": "Event constants bundled in src/lib/event.ts",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "auth identities",
@@ -38,22 +38,22 @@
     "capability": "uploaded file bytes",
     "source": "Four pictures, paper texture, intro film",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "external providers",
     "source": "Google Maps and WhatsApp links",
     "outcome": "preserve",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "public endpoints",
     "source": "Home page only",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "callbacks",
@@ -73,8 +73,8 @@
     "capability": "schedules",
     "source": "Browser countdown only",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Import and verify in preview"
+    "status": "imported",
+    "next_action": "Verify original guest experience"
   },
   {
     "capability": "secrets",

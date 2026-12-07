@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Invitation architecture
+- Preserve the TanStack home route and existing package pins when importing source; this repository already uses the supported framework.
+- Keep event facts and calendar/countdown/share logic in browser-safe helpers, with the cinematic invitation in focused components; this preserves the source experience without backend dependencies.
+- Import binary media through project-owned asset pointers; this keeps the invitation independent of the original project’s asset store.
