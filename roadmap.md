@@ -12,4 +12,4 @@
 
 ## Unified opening and transition
 - [x] Rework bronze foreground lettering and refined gold control.
-- [ ] Verify foreground exit and exact-frame continuity on desktop and mobile.
+- [x] Verify foreground exit and exact-frame continuity on desktop and mobile.
