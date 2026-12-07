@@ -7,5 +7,5 @@
 
 ## Opening refinement
 - [x] Inspect first video frame and original thread asset.
-- [ ] Replace only opening composition and make direct first-frame handover.
-- [ ] Verify mobile/desktop continuity and preserved behavior.
+- [x] Replace only opening composition and make direct first-frame handover.
+- [x] Verify mobile/desktop continuity and preserved behavior.
