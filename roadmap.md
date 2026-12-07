@@ -18,3 +18,8 @@
 - [x] Add the "WITH THE BLESSINGS OF ALLAH" label above the names.
 - [x] Give the names a naturally heavier calligraphic script in espresso brown.
 - [x] Verify mobile/desktop composition, date line, and preserved film transition.
+
+## Complete opening art direction
+- [x] Make all opening lettering espresso-dark, without text effects or panels.
+- [x] Recompose names and supporting details over the original thread frame.
+- [ ] Inspect desktop/mobile balance and verify the film handover.
