@@ -124,12 +124,13 @@ export function OpeningScreen({ onOpen, leaving = false, film = null, onGone }: 
       <div className="opening-scene">
         <img className="opening-background" src={firstFrame.url} width={720} height={1280} alt="" fetchPriority="high" />
         <div className="opening-content">
+          <p className="opening-eyebrow">{announcement.blessing}</p>
           <h1 className="opening-names">
             <span>{event.bride}</span>
             <span className="ampersand">&amp;</span>
             <span>{event.groom}</span>
           </h1>
-          <p className="opening-message">Together with their families, invite you to celebrate their Nikah.</p>
+          <p className="opening-message">{announcement.invitation}</p>
           <p className="opening-date">{event.dateLabel}</p>
           <Button variant="invitation" onClick={onOpen}>OPEN INVITATION <MoveRight aria-hidden="true" /></Button>
         </div>
