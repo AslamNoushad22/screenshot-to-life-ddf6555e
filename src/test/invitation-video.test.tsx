@@ -28,6 +28,21 @@ describe("Cinematic intro video integration", () => {
     expect(container.querySelector("video")).toBeNull();
   });
 
+  it("shows the blessing line above the names, then the sentence and button, on the opening screen", () => {
+    const { container } = renderHome();
+    const content = container.querySelector<HTMLElement>(".opening-content");
+    expect(content).not.toBeNull();
+    expect(content?.querySelector(".opening-eyebrow")?.textContent).toBe("WITH THE BLESSINGS OF ALLAH");
+
+    const text = content?.textContent ?? "";
+    const at = (s: string) => text.indexOf(s);
+    expect(at("WITH THE BLESSINGS OF ALLAH")).toBeGreaterThanOrEqual(0);
+    expect(at("WITH THE BLESSINGS OF ALLAH")).toBeLessThan(at("Fathima Rinsha"));
+    expect(at("Fathima Rinsha")).toBeLessThan(at("Anjoom Irshad"));
+    expect(at("Anjoom Irshad")).toBeLessThan(at("Together with their families, invite you to celebrate their Nikah."));
+    expect(at("Together with their families, invite you to celebrate their Nikah.")).toBeLessThan(at("OPEN INVITATION"));
+  });
+
   it("plays the muted inline video without captions, carries the hidden arch announcement, holds the final frame, and crossfades to reveal the invitation when ended", async () => {
     vi.useFakeTimers();
     try {
