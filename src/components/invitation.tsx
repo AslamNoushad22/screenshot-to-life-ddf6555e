@@ -124,7 +124,6 @@ export function OpeningScreen({ onOpen, leaving = false, film = null, onGone }: 
       <div className="opening-scene">
         <img className="opening-background" src={firstFrame.url} width={720} height={1280} alt="" fetchPriority="high" />
         <div className="opening-content">
-          <p className="opening-eyebrow">THE NIKAH</p>
           <h1 className="opening-names">
             <span>{event.bride}</span>
             <span className="ampersand">&amp;</span>
