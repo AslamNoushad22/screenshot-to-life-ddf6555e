@@ -162,7 +162,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--antique); outli
 .opening-background { display: block; width: 100%; height: 100%; }
 .opening-content { position: absolute; left: 50%; width: 38%; top: 20%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
 .opening-eyebrow { font-family: var(--font-caps); font-size: 10px; font-weight: 500; letter-spacing: 0; margin: 0; color: var(--ink); }
-.opening-names { font-family: var(--font-script); font-size: 32px; font-weight: 400; line-height: 1.12; margin: 0; color: var(--name-ink); text-shadow: var(--shadow-foil); }
+.opening-names { font-family: var(--font-script); font-size: 28px; font-weight: 400; line-height: 1.12; margin: 0; color: color-mix(in oklch, var(--antique) 45%, var(--ink)); text-shadow: var(--shadow-foil); }
 .opening-names span { display: block; white-space: nowrap; }
 .opening-names .ampersand { font-family: var(--font-display); font-style: italic; font-size: 22px; line-height: 1.4; }
 .opening-message { font-family: var(--font-display); font-size: 16px; font-weight: 500; line-height: 1.35; margin: 0; color: var(--ink); text-wrap: balance; }
@@ -182,6 +182,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--antique); outli
   .opening-date { font-size: 18px; }
   .opening .invitation-button { min-height: 52px; font-size: 12px; max-width: 280px; }
 }
+@container (max-width: 400px) { .opening-names { font-size: 22px; } }
 @media (max-height: 650px) and (max-width: 600px) { .opening-content { top: 18%; gap: 10px; } }
 .blessing-line { font-family: var(--font-display); font-style: italic; line-height: 1.5; }
 .fine-divider { display: flex; align-items: center; justify-content: center; gap: 17px; color: var(--antique); margin: 28px auto; }
