@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "src/routes/index.tsx and invitation components",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "schema",
+    "source": "No datastore or schema call sites",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "records",
+    "source": "Event constants bundled in src/lib/event.ts",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "auth identities",
+    "source": "No login or user accounts",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "authorization",
+    "source": "Public invitation only",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Four pictures, paper texture, intro film",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "external providers",
+    "source": "Google Maps and WhatsApp links",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "Home page only",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "callbacks",
+    "source": "None detected",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "webhooks",
+    "source": "None detected",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "schedules",
+    "source": "Browser countdown only",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  },
+  {
+    "capability": "secrets",
+    "source": "No environment variables or provider keys",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "cutover",
+    "source": "No published source URL or provider callback changes",
+    "outcome": "not_applicable",
+    "status": "not_applicable",
+    "next_action": ""
+  },
+  {
+    "capability": "verification",
+    "source": "Source tests and desktop/phone guest flow",
+    "outcome": "verify",
+    "status": "pending",
+    "next_action": "Import and verify in preview"
+  }
+]
