@@ -161,7 +161,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--antique); outli
 .opening { height: 100svh; position: relative; overflow: hidden; isolation: isolate; background: var(--ivory); color: var(--ink); }
 .opening-scene { position: absolute; left: 50%; top: 50%; width: max(100vw, 56.25svh); aspect-ratio: 9 / 16; transform: translate(-50%, -50%); container-type: inline-size; }
 .opening-background { display: block; width: 100%; height: 100%; }
-.opening-content { position: absolute; z-index: 1; left: 8%; width: 84%; top: 20%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; }
+.opening-content { position: absolute; z-index: 1; left: 50%; width: min(84%, calc(100vw - 40px)); transform: translateX(-50%); top: 20%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; }
 .opening-eyebrow { font-family: var(--font-caps); font-size: 10px; font-weight: 500; letter-spacing: 0; margin: 0; color: var(--ink); }
 .opening-names { font-family: var(--font-script); font-size: 42px; font-weight: 400; line-height: 1.2; margin: 0; color: var(--opening-title-ink); text-shadow: none; }
 .opening-names span { display: block; white-space: nowrap; }
